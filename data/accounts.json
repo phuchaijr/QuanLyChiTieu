@@ -1,0 +1,23 @@
+{
+  "789c21c4-46f6-4724-adfd-7878b44b467a": {
+    "id": "789c21c4-46f6-4724-adfd-7878b44b467a",
+    "accountName": "PhucHai",
+    "balance": 100.0,
+    "ownerId": "e76c78a9-804b-4f21-bf6d-42c8792b4552",
+    "__type": "CashAccount"
+  },
+  "aab9425f-c6db-4fcb-9486-896a8d734ed7": {
+    "id": "aab9425f-c6db-4fcb-9486-896a8d734ed7",
+    "accountName": "ha",
+    "balance": 0.0,
+    "ownerId": "585c6ece-3ee1-4cc0-b3e6-70e363c231bf",
+    "__type": "CashAccount"
+  },
+  "ecd7a63e-5f15-482c-bacc-1d94d95758fb": {
+    "id": "ecd7a63e-5f15-482c-bacc-1d94d95758fb",
+    "accountName": "HAI",
+    "balance": 1100.0,
+    "ownerId": "1c126955-041d-4ca2-bfb7-4e5be4b5c976",
+    "__type": "CashAccount"
+  }
+}
